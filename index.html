@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Guess the Number Game</title>
+    <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+
+<div class="game-container">
+    <h1>🎯 Guess the Number</h1>
+
+    <label>Select Difficulty:</label>
+    <select id="difficulty">
+        <option value="easy">Easy (1-50, 10 tries)</option>
+        <option value="medium" selected>Medium (1-100, 7 tries)</option>
+        <option value="hard">Hard (1-200, 5 tries)</option>
+    </select>
+
+    <p id="rangeInfo">Guess a number between 1 and 100</p>
+
+    <input type="number" id="guessInput" placeholder="Enter your guess">
+    <br>
+    <button id="checkBtn">Check Guess</button>
+    <button id="resetBtn">Play Again</button>
+
+    <div class="message" id="message"></div>
+    <div class="attempts" id="attempts">Attempts Left: 7</div>
+
+    <!-- Advanced Feature -->
+    <div class="previous-guesses" id="previousGuesses">
+        Previous Guesses: None
+    </div>
+</div>
+
+<script src="./script.js"></script>
+</body>
+</html>
